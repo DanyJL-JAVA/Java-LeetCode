@@ -15,7 +15,7 @@ public class Main {
 
 			for (int coin : coins) {
 
-				if (i >= coin && dp[i - coin] != Integer.MAX_VALUE) {
+				if (i >= coin && dp[i - coin] != Integer.MAX_VALUE) { //Hint : Why dp[i - coin] because it Checks from the Initial Point 0th index Which has no Integer.Max_Value.
 
 					dp[i] = Math.min(dp[i], dp[i - coin] + 1);
 
