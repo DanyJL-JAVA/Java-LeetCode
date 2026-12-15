@@ -13,9 +13,9 @@ public class Main {
 
         Main obj = new Main();
 
-        int[] arr = {3, 6, 9, 1}; // OUTPUT : 3
-//        int[] arr = {10, 1, 15, 3, 100}; // OUTPUT : 85
-//        int[] arr = {23, -2, 45, 38, 12, 4, 6}; //15
+//		Integer[] arr = { 3, 6, 9, 1 }; // OUTPUT : 3
+//      Integer[] arr = {10, 1, 15, 3, 100}; // OUTPUT : 85
+      Integer[] arr = {23, -2, 45, 38, 12, 4, 6}; //15
 
 
         Integer min = Integer.MAX_VALUE;
